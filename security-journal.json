@@ -5,8 +5,8 @@
   },
   "current_state": {
     "status": "ready_for_submission",
-    "last_run_id": "leadspace.gisreviewsslider-1790835820",
-    "archive_sha256": null,
+    "last_run_id": "leadspace.gisreviewsslider-1798185971",
+    "archive_sha256": "03c12eb2b1cd0ca414abfd559bbfee29056ee67b8355b8dd0dc0133cf7ed04bc",
     "open_findings": 0,
     "blocking_findings_open": 0,
     "false_positive_findings": 0,
@@ -47,6 +47,21 @@
         "still_open_findings": 0,
         "reopened_findings": 0,
         "resolved_since_previous_run": 5
+      }
+    },
+    {
+      "run_id": "leadspace.gisreviewsslider-1798185971",
+      "created_at": "2026-12-25T08:06:11+00:00",
+      "archive_sha256": "03c12eb2b1cd0ca414abfd559bbfee29056ee67b8355b8dd0dc0133cf7ed04bc",
+      "scanner_request_id": "leadspace.gisreviewsslider-1798185971",
+      "input_summary": "Проверка сборки 1.1.1 (iupdate/1.1.1.tar.gz, 59 файлов): все 5 ранее исправленных уязвимостей (JF-00001..JF-00005) остаются закрытыми. Старый HTTP Selenium-парсер http://217.114.4.16/seleniumParser/handler.php полностью удалён из кода; загрузка отзывов переведена на HTTPS API api.reviews.2gis.com с проверкой TLS (SSL_VERIFYPEER=true, SSL_VERIFYHOST=2). Endpoint /local/leadspace/gisreviewsslider/agent.php защищён POST + check_bitrix_sessid() + IsAuthorized()/IsAdmin(). LOG_FILENAME, debugPrint() и отладочный вывод в Event::eventHandler() отсутствуют. Добавлены независимое обновление таблиц компании/отзывов (без очистки при ошибках) и fallback названия компании из main/site_name или CSite. Открытых уязвимостей не обнаружено. Максимальная severity: none.",
+      "summary": {
+        "current_scan_findings": 0,
+        "severity_counts": {},
+        "new_findings": 0,
+        "still_open_findings": 0,
+        "reopened_findings": 0,
+        "resolved_since_previous_run": 0
       }
     }
   ],
